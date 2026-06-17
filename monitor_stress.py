@@ -64,7 +64,7 @@ import requests
 
 # Testbed defaults (override on the command line).
 DEFAULT_CTFD_URL = "http://ctf-landing.xstf.lan"
-DEFAULT_CTFD_TOKEN = "ctfd_39e693a68edbbd8216d59c3fb3dff16d712933970e23f6b35d4dfadddc36be17"
+DEFAULT_CTFD_TOKEN = os.getenv("CTFD_TOKEN", "")
 DEFAULT_MONITOR_URL = "http://ctf-landing.xstf.lan:33133"
 
 log = logging.getLogger("monitor_stress")
