@@ -31,6 +31,7 @@ Usage:
 """
 
 import argparse
+from datetime import datetime
 import json
 import os
 import random
@@ -573,6 +574,61 @@ def stats_printer(stats: Stats, interval: float = 5.0):
 
 
 # ---------------------------------------------------------------------------
+# Post-run helpers
+# ---------------------------------------------------------------------------
+
+def _verify_containers(ssh_target: str):
+    """SSH to the host and count leftover ctf-* containers; print a PASS/WARN verdict."""
+    print("\n[verify] Checking for leftover containers after run...")
+    try:
+        r = _ssh_run(ssh_target,
+                     "docker ps -a --format '{{.Names}}' | grep ctf- | wc -l", timeout=20)
+        count = r.stdout.strip()
+        ok = count == "0"
+        print(f"  [verify] containers with 'ctf-' prefix: {count} (expect 0) — "
+              f"{'OK' if ok else 'WARN — containers still present'}")
+        if not ok:
+            r2 = _ssh_run(ssh_target,
+                          "docker ps -a --format '{{.Names}}' | grep ctf- | head -10", timeout=10)
+            for line in r2.stdout.strip().splitlines():
+                print(f"    {line}")
+    except Exception as e:
+        print(f"  [verify] container check failed: {e}")
+
+
+def _export_monitor_db(ssh_target: str, remote_path: str, run_dir: str):
+    """scp monitor.db from the SSH target into run_dir for offline analysis."""
+    dest = os.path.join(run_dir, "monitor.db")
+    print(f"\n[export] Copying {ssh_target}:{remote_path} → {dest}")
+    try:
+        result = subprocess.run(
+            ["scp", "-o", "StrictHostKeyChecking=no", "-o", "BatchMode=yes",
+             f"{ssh_target}:{remote_path}", dest],
+            capture_output=True, text=True, timeout=60,
+        )
+        if result.returncode == 0:
+            print(f"  [export] monitor.db saved → {dest}")
+        else:
+            print(f"  [export] scp failed (rc={result.returncode}): {result.stderr.strip()}")
+    except Exception as e:
+        print(f"  [export] scp exception: {e}")
+
+
+def _save_results(run_dir: str, stats: Stats):
+    """Write a JSON summary of the run to run_dir/results.json."""
+    path = os.path.join(run_dir, "results.json")
+    with open(path, "w") as f:
+        json.dump({
+            "finished": datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "submissions": stats.submissions,
+            "correct_solves": stats.correct_solves,
+            "sharing_attempts": stats.sharing_attempts,
+            "errors": stats.errors,
+        }, f, indent=2)
+    print(f"  [results] {path}")
+
+
+# ---------------------------------------------------------------------------
 # Main
 # ---------------------------------------------------------------------------
 
@@ -611,10 +667,26 @@ def main():
                         help="Print SSH commands and their output during flag retrieval")
     parser.add_argument("--users-file", default="stress_users.json",
                         help="JSON file to persist user credentials across runs")
+    parser.add_argument("--auto-start", action="store_true",
+                        help="Skip the interactive 'Press Enter' prompt — release workers "
+                             "automatically once all have provisioned. Required for scripted loops.")
+    parser.add_argument("--run-dir", default="",
+                        help="Directory for per-run artefacts (results.json, monitor.db). "
+                             "Default: logs/stress-test-<timestamp>/ under the script directory.")
+    parser.add_argument("--monitor-db-remote", default="",
+                        help="Remote path to monitor.db on --ssh-target "
+                             "(e.g. /home/admin/remote-monitor/data/monitor.db). "
+                             "When set, the DB is scp'd to --run-dir after the run.")
     args = parser.parse_args()
 
     global _verbose
     _verbose = args.verbose
+
+    stamp = datetime.now().strftime("%Y%m%d-%H%M%S")
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    run_dir = args.run_dir or os.path.join(script_dir, "logs", f"stress-test-{stamp}")
+    os.makedirs(run_dir, exist_ok=True)
+    print(f"[*] run dir: {run_dir}")
 
     base_url = args.ctfd_url.rstrip("/")
     monitor_url = args.monitor_url.rstrip("/")
@@ -719,10 +791,14 @@ def main():
         t.start()
 
     try:
-        input("\n[*] Waiting for all instances to provision...\n"
-              "    Press Enter to release all workers and start submissions: ")
-        print("[*] Releasing workers...")
-        barrier.wait()
+        if args.auto_start:
+            print("\n[*] --auto-start: releasing workers once all have provisioned...")
+            barrier.wait()
+        else:
+            input("\n[*] Waiting for all instances to provision...\n"
+                  "    Press Enter to release all workers and start submissions: ")
+            print("[*] Releasing workers...")
+            barrier.wait()
 
         for t in threads:
             t.join()
@@ -730,6 +806,12 @@ def main():
         pass
 
     print(f"\nDone. {stats.report()}")
+
+    if args.ssh_target:
+        _verify_containers(args.ssh_target)
+    if args.monitor_db_remote and args.ssh_target:
+        _export_monitor_db(args.ssh_target, args.monitor_db_remote, run_dir)
+    _save_results(run_dir, stats)
 
 
 if __name__ == "__main__":

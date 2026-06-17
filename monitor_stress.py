@@ -651,6 +651,18 @@ def main():
     for phase in ("provision_request", "time_to_running", "attempt"):
         if phase in results:
             log.info("[%s] %s", phase, json.dumps(results[phase]))
+    if "attempt" in results:
+        att_r = results["attempt"]
+        attempted = att_r.get("sharing_attempted", 0)
+        detected = att_r.get("sharing_detected", 0)
+        if attempted > 0:
+            pct = 100.0 * detected / attempted
+            verdict = "PASS" if detected == attempted else "WARN — missed detections"
+            log.info("[sharing-accuracy] detected=%d / attempted=%d (%.1f%%) — %s",
+                     detected, attempted, pct, verdict)
+        else:
+            log.info("[sharing-accuracy] no sharing attempts recorded "
+                     "(set --sharing-chance > 0 to exercise RQ4)")
     log.info("all artifacts written to %s/", run_dir)
 
 
