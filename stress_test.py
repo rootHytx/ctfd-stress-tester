@@ -188,9 +188,12 @@ def login(base_url: str, username: str, password: str,
 
 
 def get_instance_challenges(base_url: str, admin_key: str) -> List[dict]:
+    # Content-Type: application/json is required even on GET — CTFd only processes the
+    # Authorization token header when request.is_json is True (checks Content-Type, not Accept).
     r = requests.get(
         f"{base_url}/api/v1/challenges",
-        headers={"Authorization": f"Token {admin_key}"},
+        headers={"Authorization": f"Token {admin_key}",
+                 "Content-Type": "application/json"},
         timeout=10,
     )
     r.raise_for_status()
@@ -286,7 +289,8 @@ def get_instance_info(monitor_url: str, monitor_token: str,
     try:
         r = requests.get(
             f"{monitor_url}/api/v1/plugin/info",
-            headers={"Authorization": f"Token {monitor_token}"},
+            headers={"Authorization": f"Token {monitor_token}",
+                     "Content-Type": "application/json"},
             params={"challenge_name": challenge_name, "team_id": team_id},
             timeout=10,
         )

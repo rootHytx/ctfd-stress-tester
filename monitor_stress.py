@@ -279,9 +279,11 @@ class Monitor:
 
 
 def list_challenges_via_ctfd(ctfd_url: str, ctfd_token: str) -> List[str]:
+    # CTFd only processes the Authorization token when request.is_json (checks Content-Type,
+    # not Accept), so GET requests also need Content-Type: application/json.
     r = requests.get(f"{ctfd_url.rstrip('/')}/api/v1/challenges",
                      headers={"Authorization": f"Token {ctfd_token}",
-                              "Accept": "application/json"},
+                              "Content-Type": "application/json"},
                      timeout=30, allow_redirects=False)
     if r.status_code in (301, 302, 303, 307, 308):
         raise RuntimeError(
