@@ -1,0 +1,54 @@
+{
+  "started": "2026-06-19T14:26:02.469773Z",
+  "config": {
+    "monitor_url": "http://ctf-landing.lan.xstf.pt:33133",
+    "ctfd_url": "http://ctf-landing.lan.xstf.pt",
+    "challenge_source": "monitor",
+    "challenges": "Vault volt",
+    "teams": 10,
+    "team_base": 900000,
+    "provision_concurrency": 8,
+    "poll_timeout": 180.0,
+    "submit_concurrency": 64,
+    "submit_duration": 60.0,
+    "correct_chance": 0.1,
+    "sharing_chance": 0.1,
+    "no_provision": false,
+    "no_submit": true,
+    "provision_no_wait": false,
+    "submit_only": false,
+    "cleanup": true,
+    "cleanup_only": false,
+    "output": "results.json",
+    "log_file": "monitor_stress.log",
+    "csv_prefix": "monitor_stress",
+    "run_dir": "suite/B3-ctfd-Vault volt"
+  },
+  "challenges": [
+    "Vault volt"
+  ],
+  "provision_request": {
+    "name": "provision_request",
+    "count": 10,
+    "errors": 0,
+    "mean_ms": 3.97,
+    "p50_ms": 3.42,
+    "p95_ms": 6.64,
+    "p99_ms": 6.64,
+    "max_ms": 6.64,
+    "throughput_per_s": 0.03,
+    "wall_s": 360.3,
+    "peak_concurrency": 8,
+    "targets": 10
+  },
+  "time_to_running": {
+    "name": "time_to_running",
+    "count": 0,
+    "errors": 10,
+    "throughput_per_s": 0.0,
+    "reached_running": 0,
+    "not_running_in_time": 10
+  },
+  "finished": "2026-06-19T14:32:02.773959Z",
+  "run_dir": "suite/B3-ctfd-Vault volt"
+}

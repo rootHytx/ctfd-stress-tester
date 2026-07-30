@@ -1,0 +1,49 @@
+{
+  "started": "2026-06-19T06:24:35.240334Z",
+  "config": {
+    "monitor_url": "http://ctf-landing.lan.xstf.pt:33133",
+    "ctfd_url": "http://ctf-landing.lan.xstf.pt",
+    "challenge_source": "monitor",
+    "challenges": "does-not-exist",
+    "teams": 2,
+    "team_base": 900000,
+    "provision_concurrency": 16,
+    "poll_timeout": 10.0,
+    "submit_concurrency": 64,
+    "submit_duration": 60.0,
+    "correct_chance": 0.1,
+    "sharing_chance": 0.1,
+    "no_provision": false,
+    "no_submit": true,
+    "provision_no_wait": false,
+    "submit_only": false,
+    "cleanup": false,
+    "cleanup_only": false,
+    "output": "results.json",
+    "log_file": "monitor_stress.log",
+    "csv_prefix": "monitor_stress",
+    "run_dir": "suite/D1-unregistered"
+  },
+  "challenges": [
+    "does-not-exist"
+  ],
+  "provision_request": {
+    "name": "provision_request",
+    "count": 0,
+    "errors": 2,
+    "throughput_per_s": 0.0,
+    "wall_s": 0.0,
+    "peak_concurrency": 2,
+    "targets": 2
+  },
+  "time_to_running": {
+    "name": "time_to_running",
+    "count": 0,
+    "errors": 0,
+    "throughput_per_s": 0.0,
+    "reached_running": 0,
+    "not_running_in_time": 0
+  },
+  "finished": "2026-06-19T06:24:35.243830Z",
+  "run_dir": "suite/D1-unregistered"
+}

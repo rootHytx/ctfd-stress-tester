@@ -17,15 +17,15 @@ Requirements:
 
 Usage:
   python3 stress_test.py \\
-      --ctfd-url http://localhost \\
+      --ctfd-url http://ctf-landing.lan.xstf.pt \\
       --admin-key ctfd_abc123... \\
-      --monitor-url http://localhost:33133 \\
+      --monitor-url http://ctf-landing.lan.xstf.pt:33133 \\
       --monitor-token mysecret \\
       --ssh-target docker@192.168.1.1 \\
       --users 10
 
   # Faster solve rate for quick smoke-testing:
-  python3 stress_test.py --ctfd-url http://localhost --admin-key ctfd_... \\
+  python3 stress_test.py --ctfd-url http://ctf-landing.lan.xstf.pt --admin-key ctfd_... \\
       --ssh-target docker@192.168.1.1 \\
       --users 5 --correct-chance 0.01 --sharing-chance 0.01 --delay 0.1
 """
@@ -167,15 +167,27 @@ def login(base_url: str, username: str, password: str,
             s = requests.Session()
             r = s.get(f"{base_url}/login", timeout=15)
             nonce = _extract_csrf_nonce(r.text)
-            s.post(
+            resp = s.post(
                 f"{base_url}/login",
                 data={"name": username, "password": password, "nonce": nonce},
                 timeout=15,
                 allow_redirects=True,
             )
+            # If CTFd redirected us back to /login the credentials are wrong (or user doesn't exist).
+            if "/login" in resp.url:
+                raise RuntimeError(
+                    f"login POST redirected back to {resp.url} — "
+                    "user does not exist or password is wrong; run with --force-create to create fresh users"
+                )
             me = s.get(f"{base_url}/api/v1/users/me", timeout=15)
             if me.status_code != 200:
                 raise RuntimeError(f"HTTP {me.status_code}")
+            ct = me.headers.get("Content-Type", "")
+            if "json" not in ct:
+                raise RuntimeError(
+                    f"non-JSON response from /api/v1/users/me (Content-Type: {ct!r}) — "
+                    "session is not authenticated; user may not exist in CTFd"
+                )
             data = me.json().get("data", {})
             if not data.get("id"):
                 raise RuntimeError("no user id in response")
@@ -459,6 +471,7 @@ def user_worker(
     stagger: float,
     stats: Stats,
     barrier: threading.Barrier,
+    provision_timeout: int = 180,
 ):
     tag = f"[{ctx.username}/team{ctx.team_id}]"
 
@@ -482,7 +495,7 @@ def user_worker(
             # If provisioning, poll until status becomes 'running' (compose up runs in background)
             if result.get("status") == "provisioning":
                 print(f"  {tag} {chall['name']}: provisioning, waiting for running...")
-                for _ in range(120):   # up to 60 s
+                for _ in range(provision_timeout * 2):   # 0.5 s steps
                     time.sleep(0.5)
                     info = get_instance_info(monitor_url, monitor_token,
                                              chall["name"], ctx.team_id)
@@ -641,11 +654,11 @@ def main():
         description="NervCTF CTFd stress tester",
         formatter_class=argparse.ArgumentDefaultsHelpFormatter,
     )
-    parser.add_argument("--ctfd-url", default="http://localhost",
+    parser.add_argument("--ctfd-url", default="http://ctf-landing.lan.xstf.pt",
                         help="CTFd base URL")
     parser.add_argument("--admin-key", required=True,
                         help="CTFd admin API key (ctfd_...)")
-    parser.add_argument("--monitor-url", default="http://localhost:33133",
+    parser.add_argument("--monitor-url", default="http://ctf-landing.lan.xstf.pt:33133",
                         help="Remote-monitor base URL (used for --cleanup)")
     parser.add_argument("--monitor-token", default="",
                         help="Monitor token (used for --cleanup)")
@@ -665,12 +678,17 @@ def main():
                         help="Probability of submitting another team's flag per attempt")
     parser.add_argument("--provision-stagger", type=float, default=1.0,
                         help="Seconds between each user's provision request (avoids hammering CTFd)")
+    parser.add_argument("--provision-timeout", type=int, default=180,
+                        help="Seconds to wait for each instance to reach 'running' state")
     parser.add_argument("--cleanup", action="store_true",
                         help="Stop all running instances before starting workers")
     parser.add_argument("--verbose", action="store_true",
                         help="Print SSH commands and their output during flag retrieval")
     parser.add_argument("--users-file", default="stress_users.json",
                         help="JSON file to persist user credentials across runs")
+    parser.add_argument("--force-create", action="store_true",
+                        help="Ignore saved users file and always create fresh CTFd users. "
+                             "Use this when CTFd was reset or the saved users no longer exist.")
     parser.add_argument("--auto-start", action="store_true",
                         help="Skip the interactive 'Press Enter' prompt — release workers "
                              "automatically once all have provisioned. Required for scripted loops.")
@@ -709,7 +727,9 @@ def main():
 
     # ── Load or create users ──────────────────────────────────────────────────
     saved: List[dict] = []
-    if os.path.exists(args.users_file):
+    if args.force_create:
+        print(f"--force-create: ignoring {args.users_file}, creating fresh users")
+    elif os.path.exists(args.users_file):
         saved = load_users(args.users_file)
         print(f"Loaded {len(saved)} existing user(s) from {args.users_file}")
 
@@ -786,7 +806,8 @@ def main():
                   monitor_url, args.monitor_token,
                   flags_pool, pool_lock, base_url,
                   args.correct_chance, args.sharing_chance, args.delay,
-                  i * args.provision_stagger, stats, barrier),
+                  i * args.provision_stagger, stats, barrier,
+                  args.provision_timeout),
             daemon=True,
         )
         for i, ctx in enumerate(users)

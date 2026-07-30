@@ -1,0 +1,59 @@
+{
+  "started": "2026-06-19T15:00:45.862944Z",
+  "config": {
+    "monitor_url": "http://ctf-landing.lan.xstf.pt:33133",
+    "ctfd_url": "http://ctf-landing.lan.xstf.pt",
+    "challenge_source": "monitor",
+    "challenges": "legacy-bbs",
+    "teams": 10,
+    "team_base": 900000,
+    "provision_concurrency": 8,
+    "poll_timeout": 180.0,
+    "submit_concurrency": 64,
+    "submit_duration": 60.0,
+    "correct_chance": 0.1,
+    "sharing_chance": 0.1,
+    "no_provision": false,
+    "no_submit": true,
+    "provision_no_wait": false,
+    "submit_only": false,
+    "cleanup": true,
+    "cleanup_only": false,
+    "output": "results.json",
+    "log_file": "monitor_stress.log",
+    "csv_prefix": "monitor_stress",
+    "run_dir": "suite/B3-compose-legacy-bbs"
+  },
+  "challenges": [
+    "legacy-bbs"
+  ],
+  "provision_request": {
+    "name": "provision_request",
+    "count": 10,
+    "errors": 0,
+    "mean_ms": 4.09,
+    "p50_ms": 3.11,
+    "p95_ms": 8.25,
+    "p99_ms": 8.25,
+    "max_ms": 8.25,
+    "throughput_per_s": 0.06,
+    "wall_s": 180.07,
+    "peak_concurrency": 8,
+    "targets": 10
+  },
+  "time_to_running": {
+    "name": "time_to_running",
+    "count": 9,
+    "errors": 1,
+    "mean_ms": 14327.43,
+    "p50_ms": 16059.47,
+    "p95_ms": 18561.43,
+    "p99_ms": 18561.43,
+    "max_ms": 18561.43,
+    "throughput_per_s": 0.05,
+    "reached_running": 9,
+    "not_running_in_time": 1
+  },
+  "finished": "2026-06-19T15:03:45.931608Z",
+  "run_dir": "suite/B3-compose-legacy-bbs"
+}

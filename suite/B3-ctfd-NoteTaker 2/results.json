@@ -1,0 +1,59 @@
+{
+  "started": "2026-06-19T13:55:53.346844Z",
+  "config": {
+    "monitor_url": "http://ctf-landing.lan.xstf.pt:33133",
+    "ctfd_url": "http://ctf-landing.lan.xstf.pt",
+    "challenge_source": "monitor",
+    "challenges": "NoteTaker 2",
+    "teams": 10,
+    "team_base": 900000,
+    "provision_concurrency": 8,
+    "poll_timeout": 180.0,
+    "submit_concurrency": 64,
+    "submit_duration": 60.0,
+    "correct_chance": 0.1,
+    "sharing_chance": 0.1,
+    "no_provision": false,
+    "no_submit": true,
+    "provision_no_wait": false,
+    "submit_only": false,
+    "cleanup": true,
+    "cleanup_only": false,
+    "output": "results.json",
+    "log_file": "monitor_stress.log",
+    "csv_prefix": "monitor_stress",
+    "run_dir": "suite/B3-ctfd-NoteTaker 2"
+  },
+  "challenges": [
+    "NoteTaker 2"
+  ],
+  "provision_request": {
+    "name": "provision_request",
+    "count": 10,
+    "errors": 0,
+    "mean_ms": 22.94,
+    "p50_ms": 20.78,
+    "p95_ms": 41.64,
+    "p99_ms": 41.64,
+    "max_ms": 41.64,
+    "throughput_per_s": 6.57,
+    "wall_s": 1.52,
+    "peak_concurrency": 8,
+    "targets": 10
+  },
+  "time_to_running": {
+    "name": "time_to_running",
+    "count": 10,
+    "errors": 0,
+    "mean_ms": 925.59,
+    "p50_ms": 1023.35,
+    "p95_ms": 1044.54,
+    "p99_ms": 1044.54,
+    "max_ms": 1044.54,
+    "throughput_per_s": 6.57,
+    "reached_running": 10,
+    "not_running_in_time": 0
+  },
+  "finished": "2026-06-19T13:55:54.907792Z",
+  "run_dir": "suite/B3-ctfd-NoteTaker 2"
+}

@@ -1,0 +1,700 @@
+[*] run dir: suite/C1-users10
+Fetching instance challenges...
+Found 11 challenge(s): ['Short Circuit OP', 'NoteTaker 1', 'NoteTaker 2', 'Speed Racer', 'cetified-bbs', 'legacy-bbs', 'ritica', 'Noodle2526', 'Sigma Notes', 'notebook', 'Vault volt']
+
+Stopping all running instances (--cleanup)...
+  stop_all 'Short Circuit OP': HTTP 200
+  stop_all 'NoteTaker 1': HTTP 200
+  stop_all 'NoteTaker 2': HTTP 200
+  stop_all 'Speed Racer': HTTP 200
+  stop_all 'cetified-bbs': HTTP 200
+  stop_all 'legacy-bbs': HTTP 200
+  stop_all 'ritica': HTTP 200
+  stop_all 'Noodle2526': HTTP 200
+  stop_all 'Sigma Notes': HTTP 200
+  stop_all 'notebook': HTTP 200
+  stop_all 'Vault volt': HTTP 200
+  network prune: removed 0 network(s) (rc=0)
+--force-create: ignoring stress_users.json, creating fresh users
+
+Creating 10 new user(s) (up to 8 parallel)...
+  [5/10] stress_8isvuc  user_id=15  team_id=12
+  [4/10] stress_dndhb4  user_id=14  team_id=14
+  [3/10] stress_eunckw  user_id=18  team_id=18
+  [2/10] stress_p2c6o6  user_id=17  team_id=17
+  [1/10] stress_eqslee  user_id=13  team_id=13
+  [7/10] stress_rs18p0  user_id=19  team_id=16
+  [6/10] stress_vyph2c  user_id=16  team_id=15
+  [8/10] stress_k62s8v  user_id=20  team_id=19
+  [9/10] stress_x2kdgs  user_id=21  team_id=20
+  [11/10] stress_bgnv7n  user_id=22  team_id=21
+  Saved 10 user(s) to stress_users.json
+
+Logging in 10 user(s)...
+
+Starting 10 user workers
+  correct_chance=3.00e-01  sharing_chance=0.00e+00  delay=0.05s  provision_stagger=2.0s
+  Phase 1: all users provision instances simultaneously
+  Phase 2: all users start submitting once every instance is up
+
+
+[*] --auto-start: releasing workers once all have provisioned...
+  [stress_eunckw/team18] Short Circuit OP: provisioning, waiting for running...
+  [stress_8isvuc/team12] Short Circuit OP: provisioning, waiting for running...
+  [stress_dndhb4/team14] Short Circuit OP: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+  [stress_rs18p0/team16] Short Circuit OP: provisioning, waiting for running...
+  [stress_eqslee/team13] Short Circuit OP: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+  [stress_p2c6o6/team17] Short Circuit OP: provisioning, waiting for running...
+  [stress_vyph2c/team15] Short Circuit OP: provisioning, waiting for running...
+  [stress_k62s8v/team19] Short Circuit OP: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+  [stress_x2kdgs/team20] Short Circuit OP: provisioning, waiting for running...
+  [stress_bgnv7n/team21] Short Circuit OP: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=0
+  [stress_eunckw/team18] Short Circuit OP: timed out waiting for provisioning
+  [stress_eunckw/team18] NoteTaker 1: provisioning, waiting for running...
+  [stress_8isvuc/team12] Short Circuit OP: timed out waiting for provisioning
+  [stress_8isvuc/team12] NoteTaker 1: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=2
+  [stress_dndhb4/team14] Short Circuit OP: timed out waiting for provisioning
+  [stress_dndhb4/team14] NoteTaker 1: provisioning, waiting for running...
+  [stress_rs18p0/team16] Short Circuit OP: timed out waiting for provisioning
+  [stress_rs18p0/team16] NoteTaker 1: provisioning, waiting for running...
+  [stress_eqslee/team13] Short Circuit OP: timed out waiting for provisioning
+  [stress_eqslee/team13] NoteTaker 1: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=5
+  [stress_p2c6o6/team17] Short Circuit OP: timed out waiting for provisioning
+  [stress_p2c6o6/team17] NoteTaker 1: provisioning, waiting for running...
+  [stress_vyph2c/team15] Short Circuit OP: timed out waiting for provisioning
+  [stress_vyph2c/team15] NoteTaker 1: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=7
+  [stress_k62s8v/team19] Short Circuit OP: timed out waiting for provisioning
+  [stress_k62s8v/team19] NoteTaker 1: provisioning, waiting for running...
+  [stress_x2kdgs/team20] Short Circuit OP: timed out waiting for provisioning
+  [stress_x2kdgs/team20] NoteTaker 1: provisioning, waiting for running...
+  [stress_bgnv7n/team21] Short Circuit OP: timed out waiting for provisioning
+  [stress_bgnv7n/team21] NoteTaker 1: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=10
+  [stress_eunckw/team18] NoteTaker 1: timed out waiting for provisioning
+  [stress_eunckw/team18] NoteTaker 2: provisioning, waiting for running...
+  [stress_8isvuc/team12] NoteTaker 1: timed out waiting for provisioning
+  [stress_8isvuc/team12] NoteTaker 2: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=12
+  [stress_dndhb4/team14] NoteTaker 1: timed out waiting for provisioning
+  [stress_dndhb4/team14] NoteTaker 2: provisioning, waiting for running...
+  [stress_rs18p0/team16] NoteTaker 1: timed out waiting for provisioning
+  [stress_rs18p0/team16] NoteTaker 2: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=14
+  [stress_eqslee/team13] NoteTaker 1: timed out waiting for provisioning
+  [stress_eqslee/team13] NoteTaker 2: provisioning, waiting for running...
+  [stress_p2c6o6/team17] NoteTaker 1: timed out waiting for provisioning
+  [stress_p2c6o6/team17] NoteTaker 2: provisioning, waiting for running...
+  [stress_vyph2c/team15] NoteTaker 1: timed out waiting for provisioning
+  [stress_vyph2c/team15] NoteTaker 2: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=17
+  [stress_k62s8v/team19] NoteTaker 1: timed out waiting for provisioning
+  [stress_k62s8v/team19] NoteTaker 2: provisioning, waiting for running...
+  [stress_x2kdgs/team20] NoteTaker 1: timed out waiting for provisioning
+  [stress_x2kdgs/team20] NoteTaker 2: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=19
+  [stress_bgnv7n/team21] NoteTaker 1: timed out waiting for provisioning
+  [stress_bgnv7n/team21] NoteTaker 2: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=20
+  [stress_eunckw/team18] NoteTaker 2: timed out waiting for provisioning
+  [stress_eunckw/team18] Speed Racer: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=21
+  [stress_8isvuc/team12] NoteTaker 2: timed out waiting for provisioning
+  [stress_8isvuc/team12] Speed Racer: provisioning, waiting for running...
+  [stress_dndhb4/team14] NoteTaker 2: timed out waiting for provisioning
+  [stress_dndhb4/team14] Speed Racer: provisioning, waiting for running...
+  [stress_rs18p0/team16] NoteTaker 2: timed out waiting for provisioning
+  [stress_rs18p0/team16] Speed Racer: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=24
+  [stress_eqslee/team13] NoteTaker 2: timed out waiting for provisioning
+  [stress_eqslee/team13] Speed Racer: provisioning, waiting for running...
+  [stress_p2c6o6/team17] NoteTaker 2: timed out waiting for provisioning
+  [stress_p2c6o6/team17] Speed Racer: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=26
+  [stress_vyph2c/team15] NoteTaker 2: timed out waiting for provisioning
+  [stress_vyph2c/team15] Speed Racer: provisioning, waiting for running...
+  [stress_k62s8v/team19] NoteTaker 2: timed out waiting for provisioning
+  [stress_k62s8v/team19] Speed Racer: provisioning, waiting for running...
+  [stress_x2kdgs/team20] NoteTaker 2: timed out waiting for provisioning
+  [stress_x2kdgs/team20] Speed Racer: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=29
+  [stress_bgnv7n/team21] NoteTaker 2: timed out waiting for provisioning
+  [stress_bgnv7n/team21] Speed Racer: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=30
+  [stress_eunckw/team18] Speed Racer: timed out waiting for provisioning
+  [stress_eunckw/team18] cetified-bbs: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=31
+  [stress_8isvuc/team12] Speed Racer: timed out waiting for provisioning
+  [stress_8isvuc/team12] cetified-bbs: provisioning, waiting for running...
+  [stress_dndhb4/team14] Speed Racer: timed out waiting for provisioning
+  [stress_dndhb4/team14] cetified-bbs: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=33
+  [stress_rs18p0/team16] Speed Racer: timed out waiting for provisioning
+  [stress_rs18p0/team16] cetified-bbs: provisioning, waiting for running...
+  [stress_eqslee/team13] Speed Racer: timed out waiting for provisioning
+  [stress_eqslee/team13] cetified-bbs: provisioning, waiting for running...
+  [stress_p2c6o6/team17] Speed Racer: timed out waiting for provisioning
+  [stress_p2c6o6/team17] cetified-bbs: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=36
+  [stress_vyph2c/team15] Speed Racer: timed out waiting for provisioning
+  [stress_vyph2c/team15] cetified-bbs: provisioning, waiting for running...
+  [stress_k62s8v/team19] Speed Racer: timed out waiting for provisioning
+  [stress_k62s8v/team19] cetified-bbs: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=38
+  [stress_x2kdgs/team20] Speed Racer: timed out waiting for provisioning
+  [stress_x2kdgs/team20] cetified-bbs: provisioning, waiting for running...
+  [stress_bgnv7n/team21] Speed Racer: timed out waiting for provisioning
+  [stress_bgnv7n/team21] cetified-bbs: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=40
+  [stress_eunckw/team18] cetified-bbs: timed out waiting for provisioning
+  [stress_eunckw/team18] legacy-bbs: provisioning, waiting for running...
+  [stress_8isvuc/team12] cetified-bbs: timed out waiting for provisioning
+  [stress_8isvuc/team12] legacy-bbs: provisioning, waiting for running...
+  [stress_dndhb4/team14] cetified-bbs: timed out waiting for provisioning
+  [stress_dndhb4/team14] legacy-bbs: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=43
+  [stress_rs18p0/team16] cetified-bbs: timed out waiting for provisioning
+  [stress_rs18p0/team16] legacy-bbs: provisioning, waiting for running...
+  [stress_eqslee/team13] cetified-bbs: timed out waiting for provisioning
+  [stress_eqslee/team13] legacy-bbs: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=45
+  [stress_p2c6o6/team17] cetified-bbs: timed out waiting for provisioning
+  [stress_p2c6o6/team17] legacy-bbs: provisioning, waiting for running...
+  [stress_vyph2c/team15] cetified-bbs: timed out waiting for provisioning
+  [stress_vyph2c/team15] legacy-bbs: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=47
+  [stress_k62s8v/team19] cetified-bbs: timed out waiting for provisioning
+  [stress_k62s8v/team19] legacy-bbs: provisioning, waiting for running...
+  [stress_x2kdgs/team20] cetified-bbs: timed out waiting for provisioning
+  [stress_x2kdgs/team20] legacy-bbs: provisioning, waiting for running...
+  [stress_bgnv7n/team21] cetified-bbs: timed out waiting for provisioning
+  [stress_bgnv7n/team21] legacy-bbs: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=50
+  [stress_eunckw/team18] legacy-bbs: timed out waiting for provisioning
+  [stress_eunckw/team18] ritica: provisioning, waiting for running...
+  [stress_8isvuc/team12] legacy-bbs: timed out waiting for provisioning
+  [stress_8isvuc/team12] ritica: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=52
+  [stress_dndhb4/team14] legacy-bbs: timed out waiting for provisioning
+  [stress_dndhb4/team14] ritica: provisioning, waiting for running...
+  [stress_rs18p0/team16] legacy-bbs: timed out waiting for provisioning
+  [stress_rs18p0/team16] ritica: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=54
+  [stress_eqslee/team13] legacy-bbs: timed out waiting for provisioning
+  [stress_eqslee/team13] ritica: provisioning, waiting for running...
+  [stress_p2c6o6/team17] legacy-bbs: timed out waiting for provisioning
+  [stress_p2c6o6/team17] ritica: provisioning, waiting for running...
+  [stress_vyph2c/team15] legacy-bbs: timed out waiting for provisioning
+  [stress_vyph2c/team15] ritica: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=57
+  [stress_k62s8v/team19] legacy-bbs: timed out waiting for provisioning
+  [stress_k62s8v/team19] ritica: provisioning, waiting for running...
+  [stress_x2kdgs/team20] legacy-bbs: timed out waiting for provisioning
+  [stress_x2kdgs/team20] ritica: provisioning, waiting for running...
+  [stress_bgnv7n/team21] legacy-bbs: timed out waiting for provisioning
+  [stress_bgnv7n/team21] ritica: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=60
+  [stress_eunckw/team18] ritica: timed out waiting for provisioning
+  [stress_eunckw/team18] Noodle2526: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=61
+  [stress_8isvuc/team12] ritica: timed out waiting for provisioning
+  [stress_8isvuc/team12] Noodle2526: provisioning, waiting for running...
+  [stress_dndhb4/team14] ritica: timed out waiting for provisioning
+  [stress_dndhb4/team14] Noodle2526: provisioning, waiting for running...
+  [stress_rs18p0/team16] ritica: timed out waiting for provisioning
+  [stress_rs18p0/team16] Noodle2526: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=64
+  [stress_eqslee/team13] ritica: timed out waiting for provisioning
+  [stress_eqslee/team13] Noodle2526: provisioning, waiting for running...
+  [stress_p2c6o6/team17] ritica: timed out waiting for provisioning
+  [stress_p2c6o6/team17] Noodle2526: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=66
+  [stress_vyph2c/team15] ritica: timed out waiting for provisioning
+  [stress_vyph2c/team15] Noodle2526: provisioning, waiting for running...
+  [stress_k62s8v/team19] ritica: timed out waiting for provisioning
+  [stress_k62s8v/team19] Noodle2526: provisioning, waiting for running...
+  [stress_x2kdgs/team20] ritica: timed out waiting for provisioning
+  [stress_x2kdgs/team20] Noodle2526: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=69
+  [stress_bgnv7n/team21] ritica: timed out waiting for provisioning
+  [stress_bgnv7n/team21] Noodle2526: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=70
+  [stress_eunckw/team18] Noodle2526: timed out waiting for provisioning
+  [stress_eunckw/team18] Sigma Notes: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=71
+  [stress_8isvuc/team12] Noodle2526: timed out waiting for provisioning
+  [stress_8isvuc/team12] Sigma Notes: provisioning, waiting for running...
+  [stress_dndhb4/team14] Noodle2526: timed out waiting for provisioning
+  [stress_dndhb4/team14] Sigma Notes: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=73
+  [stress_rs18p0/team16] Noodle2526: timed out waiting for provisioning
+  [stress_rs18p0/team16] Sigma Notes: provisioning, waiting for running...
+  [stress_eqslee/team13] Noodle2526: timed out waiting for provisioning
+  [stress_eqslee/team13] Sigma Notes: provisioning, waiting for running...
+  [stress_p2c6o6/team17] Noodle2526: timed out waiting for provisioning
+  [stress_p2c6o6/team17] Sigma Notes: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=76
+  [stress_vyph2c/team15] Noodle2526: timed out waiting for provisioning
+  [stress_vyph2c/team15] Sigma Notes: provisioning, waiting for running...
+  [stress_k62s8v/team19] Noodle2526: timed out waiting for provisioning
+  [stress_k62s8v/team19] Sigma Notes: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=78
+  [stress_x2kdgs/team20] Noodle2526: timed out waiting for provisioning
+  [stress_x2kdgs/team20] Sigma Notes: provisioning, waiting for running...
+  [stress_bgnv7n/team21] Noodle2526: timed out waiting for provisioning
+  [stress_bgnv7n/team21] Sigma Notes: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=80
+  [stress_eunckw/team18] Sigma Notes: timed out waiting for provisioning
+  [stress_eunckw/team18] notebook: provisioning, waiting for running...
+  [stress_8isvuc/team12] Sigma Notes: timed out waiting for provisioning
+  [stress_8isvuc/team12] notebook: provisioning, waiting for running...
+  [stress_dndhb4/team14] Sigma Notes: timed out waiting for provisioning
+  [stress_dndhb4/team14] notebook: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=83
+  [stress_rs18p0/team16] Sigma Notes: timed out waiting for provisioning
+  [stress_rs18p0/team16] notebook: provisioning, waiting for running...
+  [stress_eqslee/team13] Sigma Notes: timed out waiting for provisioning
+  [stress_eqslee/team13] notebook: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=85
+  [stress_p2c6o6/team17] Sigma Notes: timed out waiting for provisioning
+  [stress_p2c6o6/team17] notebook: provisioning, waiting for running...
+  [stress_vyph2c/team15] Sigma Notes: timed out waiting for provisioning
+  [stress_vyph2c/team15] notebook: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=87
+  [stress_k62s8v/team19] Sigma Notes: timed out waiting for provisioning
+  [stress_k62s8v/team19] notebook: provisioning, waiting for running...
+  [stress_x2kdgs/team20] Sigma Notes: timed out waiting for provisioning
+  [stress_x2kdgs/team20] notebook: provisioning, waiting for running...
+  [stress_bgnv7n/team21] Sigma Notes: timed out waiting for provisioning
+  [stress_bgnv7n/team21] notebook: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=90
+  [stress_eunckw/team18] notebook: timed out waiting for provisioning
+  [stress_eunckw/team18] Vault volt: provisioning, waiting for running...
+  [stress_8isvuc/team12] notebook: timed out waiting for provisioning
+  [stress_8isvuc/team12] Vault volt: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=92
+  [stress_dndhb4/team14] notebook: timed out waiting for provisioning
+  [stress_dndhb4/team14] Vault volt: provisioning, waiting for running...
+  [stress_rs18p0/team16] notebook: timed out waiting for provisioning
+  [stress_rs18p0/team16] Vault volt: provisioning, waiting for running...
+  [stress_eqslee/team13] notebook: timed out waiting for provisioning
+  [stress_eqslee/team13] Vault volt: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=95
+  [stress_p2c6o6/team17] notebook: timed out waiting for provisioning
+  [stress_p2c6o6/team17] Vault volt: provisioning, waiting for running...
+  [stress_vyph2c/team15] notebook: timed out waiting for provisioning
+  [stress_vyph2c/team15] Vault volt: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=97
+  [stress_k62s8v/team19] notebook: timed out waiting for provisioning
+  [stress_k62s8v/team19] Vault volt: provisioning, waiting for running...
+  [stress_x2kdgs/team20] notebook: timed out waiting for provisioning
+  [stress_x2kdgs/team20] Vault volt: provisioning, waiting for running...
+  [stress_bgnv7n/team21] notebook: timed out waiting for provisioning
+  [stress_bgnv7n/team21] Vault volt: provisioning, waiting for running...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=100
+  [stress_eunckw/team18] Vault volt: timed out waiting for provisioning
+  [stress_eunckw/team18] provisioned 0 instance(s) — ready, waiting for start signal...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=101
+  [stress_8isvuc/team12] Vault volt: timed out waiting for provisioning
+  [stress_8isvuc/team12] provisioned 0 instance(s) — ready, waiting for start signal...
+  [stress_dndhb4/team14] Vault volt: timed out waiting for provisioning
+  [stress_dndhb4/team14] provisioned 0 instance(s) — ready, waiting for start signal...
+  [stress_rs18p0/team16] Vault volt: timed out waiting for provisioning
+  [stress_rs18p0/team16] provisioned 0 instance(s) — ready, waiting for start signal...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=104
+  [stress_eqslee/team13] Vault volt: timed out waiting for provisioning
+  [stress_eqslee/team13] provisioned 0 instance(s) — ready, waiting for start signal...
+  [stress_p2c6o6/team17] Vault volt: timed out waiting for provisioning
+  [stress_p2c6o6/team17] provisioned 0 instance(s) — ready, waiting for start signal...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=106
+  [stress_vyph2c/team15] Vault volt: timed out waiting for provisioning
+  [stress_vyph2c/team15] provisioned 0 instance(s) — ready, waiting for start signal...
+  [stress_k62s8v/team19] Vault volt: timed out waiting for provisioning
+  [stress_k62s8v/team19] provisioned 0 instance(s) — ready, waiting for start signal...
+  [stress_x2kdgs/team20] Vault volt: timed out waiting for provisioning
+  [stress_x2kdgs/team20] provisioned 0 instance(s) — ready, waiting for start signal...
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=109
+  [stress_bgnv7n/team21] Vault volt: timed out waiting for provisioning
+  [stress_bgnv7n/team21] provisioned 0 instance(s) — ready, waiting for start signal...
+  [stress_bgnv7n/team21] no instances provisioned, exiting
+  [stress_eunckw/team18] no instances provisioned, exiting
+  [stress_rs18p0/team16] no instances provisioned, exiting
+  [stress_8isvuc/team12] no instances provisioned, exiting
+  [stress_dndhb4/team14] no instances provisioned, exiting
+  [stress_x2kdgs/team20] no instances provisioned, exiting
+  [stress_k62s8v/team19] no instances provisioned, exiting
+  [stress_vyph2c/team15] no instances provisioned, exiting
+  [stress_eqslee/team13] no instances provisioned, exiting
+  [stress_p2c6o6/team17] no instances provisioned, exiting
+
+Done. submissions=0  correct=0  sharing_attempts=0  errors=110
+
+[verify] Checking for leftover containers after run...
+  [verify] containers with 'ctf-' prefix: 2123 (expect 0) — WARN — containers still present
+[stats] submissions=0  correct=0  sharing_attempts=0  errors=110
+    ctf-ritica-spr1pg
+    ctf-ritica-aa3djk
+    ctf-ritica-fq9pfs
+    ctf-ritica-ksyxlg
+    ctf-ritica-og6asz
+    ctf-ritica-yz6j8m
+    ctf-ritica-mkajja
+    ctf-ritica-ojmxfd
+    ctf-ritica-njorjq
+    ctf-ritica-hekewl
+  [results] suite/C1-users10/results.json

@@ -1,0 +1,28 @@
+2026-06-19 15:03:46,085 INFO run dir: suite/B3-compose-Noodle2526
+2026-06-19 15:03:46,085 INFO run start: {"monitor_url": "http://ctf-landing.lan.xstf.pt:33133", "ctfd_url": "http://ctf-landing.lan.xstf.pt", "challenge_source": "monitor", "challenges": "Noodle2526", "teams": 10, "team_base": 900000, "provision_concurrency": 8, "poll_timeout": 180.0, "submit_concurrency": 64, "submit_duration": 60.0, "correct_chance": 0.1, "sharing_chance": 0.1, "no_provision": false, "no_submit": true, "provision_no_wait": false, "submit_only": false, "cleanup": true, "cleanup_only": false, "output": "results.json", "log_file": "monitor_stress.log", "csv_prefix": "monitor_stress", "run_dir": "suite/B3-compose-Noodle2526"}
+2026-06-19 15:03:46,088 INFO preflight OK: monitor reachable and token accepted
+2026-06-19 15:03:46,088 INFO targeting 1 challenge(s): ['Noodle2526']
+2026-06-19 15:03:46,088 INFO synthesising 10 team(s) from base id 900000
+2026-06-19 15:03:46,088 INFO pre-run cleanup
+2026-06-19 15:03:46,089 INFO phase 1: provisioning 10 instance(s), concurrency 8
+2026-06-19 15:03:47,089 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 15:03:48,090 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 15:03:49,090 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 15:03:50,090 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 15:03:51,091 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 15:03:52,091 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 15:03:53,091 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 15:03:54,092 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 15:03:55,092 INFO ts phase=provision prov_inflight=6 att_inflight=0 prov_done=10 att_done=0 att_per_s=0
+2026-06-19 15:03:56,092 INFO ts phase=provision prov_inflight=2 att_inflight=0 prov_done=10 att_done=0 att_per_s=0
+2026-06-19 15:03:57,092 INFO ts phase=provision prov_inflight=2 att_inflight=0 prov_done=10 att_done=0 att_per_s=0
+2026-06-19 15:03:58,093 INFO ts phase=provision prov_inflight=2 att_inflight=0 prov_done=10 att_done=0 att_per_s=0
+2026-06-19 15:03:59,093 INFO ts phase=provision prov_inflight=2 att_inflight=0 prov_done=10 att_done=0 att_per_s=0
+2026-06-19 15:03:59,140 INFO provision requests accepted: 10, reached running: 10/10 in 13.1s, peak conc 8
+2026-06-19 15:03:59,140 INFO 10 live instance(s) available for submission
+2026-06-19 15:03:59,140 INFO post-run cleanup
+2026-06-19 15:03:59,142 INFO ========================================================
+2026-06-19 15:03:59,142 INFO STRESS TEST SUMMARY
+2026-06-19 15:03:59,142 INFO [provision_request] {"name": "provision_request", "count": 10, "errors": 0, "mean_ms": 5.42, "p50_ms": 4.75, "p95_ms": 9.51, "p99_ms": 9.51, "max_ms": 9.51, "throughput_per_s": 0.77, "wall_s": 13.05, "peak_concurrency": 8, "targets": 10}
+2026-06-19 15:03:59,142 INFO [time_to_running] {"name": "time_to_running", "count": 10, "errors": 0, "mean_ms": 7980.93, "p50_ms": 8534.01, "p95_ms": 9538.0, "p99_ms": 9538.0, "max_ms": 9538.0, "throughput_per_s": 0.77, "reached_running": 10, "not_running_in_time": 0}
+2026-06-19 15:03:59,142 INFO all artifacts written to suite/B3-compose-Noodle2526/

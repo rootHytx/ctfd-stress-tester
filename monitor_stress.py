@@ -36,7 +36,7 @@ Requirements: pip install requests
 
 Example:
   python3 monitor_stress.py \\
-      --monitor-url http://ctf-landing.xstf.lan:33133 \\
+      --monitor-url http://ctf-landing.lan.xstf.pt:33133 \\
       --monitor-token <monitor token> \\
       --teams 100 --provision-concurrency 16 \\
       --submit-concurrency 64 --submit-duration 60 \\
@@ -63,9 +63,9 @@ import requests
 
 
 # Testbed defaults (override on the command line).
-DEFAULT_CTFD_URL = "http://ctf-landing.xstf.lan"
+DEFAULT_CTFD_URL = "http://ctf-landing.lan.xstf.pt"
 DEFAULT_CTFD_TOKEN = os.getenv("CTFD_TOKEN", "")
-DEFAULT_MONITOR_URL = "http://ctf-landing.xstf.lan:33133"
+DEFAULT_MONITOR_URL = "http://ctf-landing.lan.xstf.pt:33133"
 
 log = logging.getLogger("monitor_stress")
 

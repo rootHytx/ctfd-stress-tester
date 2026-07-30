@@ -1,0 +1,31 @@
+2026-06-18 20:55:30,101 INFO run dir: suite/B1-conc50
+2026-06-18 20:55:30,101 INFO run start: {"monitor_url": "http://ctf-landing.lan.xstf.pt:33133", "ctfd_url": "http://ctf-landing.lan.xstf.pt", "challenge_source": "monitor", "challenges": "Short Circuit OP,NoteTaker 1,NoteTaker 2,Speed Racer,cetified-bbs,legacy-bbs,ritica,Noodle2526,Sigma Notes,notebook,Vault volt", "teams": 500, "team_base": 900000, "provision_concurrency": 50, "poll_timeout": 120.0, "submit_concurrency": 64, "submit_duration": 60.0, "correct_chance": 0.1, "sharing_chance": 0.1, "no_provision": false, "no_submit": true, "provision_no_wait": true, "submit_only": false, "cleanup": true, "cleanup_only": false, "output": "results.json", "log_file": "monitor_stress.log", "csv_prefix": "monitor_stress", "run_dir": "suite/B1-conc50"}
+2026-06-18 20:55:30,104 INFO preflight OK: monitor reachable and token accepted
+2026-06-18 20:55:30,104 INFO targeting 11 challenge(s): ['Short Circuit OP', 'NoteTaker 1', 'NoteTaker 2', 'Speed Racer', 'cetified-bbs', 'legacy-bbs', 'ritica', 'Noodle2526', 'Sigma Notes', 'notebook', 'Vault volt']
+2026-06-18 20:55:30,104 INFO synthesising 500 team(s) from base id 900000
+2026-06-18 20:55:30,104 INFO pre-run cleanup
+2026-06-18 20:55:30,230 INFO phase 1: provisioning 5500 instance(s), concurrency 50
+2026-06-18 20:55:31,240 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=272 att_done=0 att_per_s=0
+2026-06-18 20:55:32,240 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=514 att_done=0 att_per_s=0
+2026-06-18 20:55:33,240 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=736 att_done=0 att_per_s=0
+2026-06-18 20:55:34,247 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=1085 att_done=0 att_per_s=0
+2026-06-18 20:55:35,257 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=1404 att_done=0 att_per_s=0
+2026-06-18 20:55:36,258 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=1850 att_done=0 att_per_s=0
+2026-06-18 20:55:37,258 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=2185 att_done=0 att_per_s=0
+2026-06-18 20:55:38,272 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=2567 att_done=0 att_per_s=0
+2026-06-18 20:55:39,310 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=2910 att_done=0 att_per_s=0
+2026-06-18 20:55:40,337 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=3297 att_done=0 att_per_s=0
+2026-06-18 20:55:41,340 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=3721 att_done=0 att_per_s=0
+2026-06-18 20:55:42,351 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=4079 att_done=0 att_per_s=0
+2026-06-18 20:55:43,352 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=4414 att_done=0 att_per_s=0
+2026-06-18 20:55:44,352 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=4748 att_done=0 att_per_s=0
+2026-06-18 20:55:45,352 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=5086 att_done=0 att_per_s=0
+2026-06-18 20:55:46,352 INFO ts phase=provision prov_inflight=50 att_inflight=0 prov_done=5423 att_done=0 att_per_s=0
+2026-06-18 20:55:46,689 INFO provision requests accepted: 5500, reached running: 0/5500 in 16.5s, peak conc 50
+2026-06-18 20:55:46,689 INFO 0 live instance(s) available for submission
+2026-06-18 20:55:46,689 INFO post-run cleanup
+2026-06-18 20:55:47,353 INFO ts phase=cleanup prov_inflight=0 att_inflight=0 prov_done=5500 att_done=0 att_per_s=0
+2026-06-18 20:55:47,369 INFO ========================================================
+2026-06-18 20:55:47,369 INFO STRESS TEST SUMMARY
+2026-06-18 20:55:47,369 INFO [provision_request] {"name": "provision_request", "count": 5500, "errors": 0, "mean_ms": 148.77, "p50_ms": 37.76, "p95_ms": 342.18, "p99_ms": 462.62, "max_ms": 13403.94, "throughput_per_s": 334.2, "wall_s": 16.46, "peak_concurrency": 50, "targets": 5500}
+2026-06-18 20:55:47,369 INFO all artifacts written to suite/B1-conc50/

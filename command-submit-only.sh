@@ -8,7 +8,7 @@
 
 set -euo pipefail
 
-MONITOR_URL="http://ctf-landing.xstf.lan:33133"
+MONITOR_URL="http://ctf-landing.lan.xstf.pt:33133"
 MONITOR_TOKEN="${MONITOR_TOKEN:-REPLACE_WITH_MONITOR_TOKEN}"
 
 python monitor_stress.py \

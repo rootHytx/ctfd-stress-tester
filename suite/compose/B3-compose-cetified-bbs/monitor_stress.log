@@ -1,0 +1,22 @@
+2026-06-19 14:54:46,166 INFO run dir: suite/B3-compose-cetified-bbs
+2026-06-19 14:54:46,166 INFO run start: {"monitor_url": "http://ctf-landing.lan.xstf.pt:33133", "ctfd_url": "http://ctf-landing.lan.xstf.pt", "challenge_source": "monitor", "challenges": "cetified-bbs", "teams": 10, "team_base": 900000, "provision_concurrency": 8, "poll_timeout": 180.0, "submit_concurrency": 64, "submit_duration": 60.0, "correct_chance": 0.1, "sharing_chance": 0.1, "no_provision": false, "no_submit": true, "provision_no_wait": false, "submit_only": false, "cleanup": true, "cleanup_only": false, "output": "results.json", "log_file": "monitor_stress.log", "csv_prefix": "monitor_stress", "run_dir": "suite/B3-compose-cetified-bbs"}
+2026-06-19 14:54:46,169 INFO preflight OK: monitor reachable and token accepted
+2026-06-19 14:54:46,169 INFO targeting 1 challenge(s): ['cetified-bbs']
+2026-06-19 14:54:46,169 INFO synthesising 10 team(s) from base id 900000
+2026-06-19 14:54:46,169 INFO pre-run cleanup
+2026-06-19 14:54:46,170 INFO phase 1: provisioning 10 instance(s), concurrency 8
+2026-06-19 14:54:47,171 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 14:54:48,171 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 14:54:49,171 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 14:54:50,171 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 14:54:51,172 INFO ts phase=provision prov_inflight=8 att_inflight=0 prov_done=8 att_done=0 att_per_s=0
+2026-06-19 14:54:52,172 INFO ts phase=provision prov_inflight=2 att_inflight=0 prov_done=10 att_done=0 att_per_s=0
+2026-06-19 14:54:53,172 INFO ts phase=provision prov_inflight=2 att_inflight=0 prov_done=10 att_done=0 att_per_s=0
+2026-06-19 14:54:53,708 INFO provision requests accepted: 10, reached running: 10/10 in 7.5s, peak conc 8
+2026-06-19 14:54:53,708 INFO 10 live instance(s) available for submission
+2026-06-19 14:54:53,708 INFO post-run cleanup
+2026-06-19 14:54:53,710 INFO ========================================================
+2026-06-19 14:54:53,710 INFO STRESS TEST SUMMARY
+2026-06-19 14:54:53,710 INFO [provision_request] {"name": "provision_request", "count": 10, "errors": 0, "mean_ms": 5.9, "p50_ms": 5.85, "p95_ms": 9.51, "p99_ms": 9.51, "max_ms": 9.51, "throughput_per_s": 1.33, "wall_s": 7.54, "peak_concurrency": 8, "targets": 10}
+2026-06-19 14:54:53,710 INFO [time_to_running] {"name": "time_to_running", "count": 10, "errors": 0, "mean_ms": 4525.29, "p50_ms": 5026.67, "p95_ms": 5033.91, "p99_ms": 5033.91, "max_ms": 5033.91, "throughput_per_s": 1.33, "reached_running": 10, "not_running_in_time": 0}
+2026-06-19 14:54:53,710 INFO all artifacts written to suite/B3-compose-cetified-bbs/

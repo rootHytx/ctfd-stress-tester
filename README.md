@@ -53,7 +53,7 @@ Or directly:
 
 ```sh
 ~/.venv/bin/python monitor_stress.py \
-    --monitor-url http://ctf-landing.xstf.lan:33133 \
+    --monitor-url http://ctf-landing.lan.xstf.pt:33133 \
     --monitor-token <monitor token> \
     --challenge-source ctfd \
     --teams 100 \
@@ -63,7 +63,7 @@ Or directly:
     --cleanup
 ```
 
-The CTFd URL/token default to the testbed (`http://ctf-landing.xstf.lan`) and are
+The CTFd URL/token default to the testbed (`http://ctf-landing.lan.xstf.pt`) and are
 only consulted when `--challenge-source ctfd` (to read the instance-challenge list
 from CTFd instead of the monitor).
 

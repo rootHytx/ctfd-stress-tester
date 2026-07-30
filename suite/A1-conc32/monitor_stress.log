@@ -1,0 +1,74 @@
+2026-06-18 17:27:17,691 INFO run dir: suite/A1-conc32
+2026-06-18 17:27:17,692 INFO run start: {"monitor_url": "http://ctf-landing.lan.xstf.pt:33133", "ctfd_url": "http://ctf-landing.lan.xstf.pt", "challenge_source": "monitor", "challenges": "stress-a,stress-b,stress-c", "teams": 200, "team_base": 900000, "provision_concurrency": 16, "poll_timeout": 120.0, "submit_concurrency": 32, "submit_duration": 60.0, "correct_chance": 0.1, "sharing_chance": 0.1, "no_provision": false, "no_submit": false, "provision_no_wait": false, "submit_only": true, "cleanup": false, "cleanup_only": false, "output": "results.json", "log_file": "monitor_stress.log", "csv_prefix": "monitor_stress", "run_dir": "suite/A1-conc32"}
+2026-06-18 17:27:17,694 INFO preflight OK: monitor reachable and token accepted
+2026-06-18 17:27:17,694 INFO targeting 3 challenge(s): ['stress-a', 'stress-b', 'stress-c']
+2026-06-18 17:27:17,694 INFO synthesising 200 team(s) from base id 900000
+2026-06-18 17:27:17,695 INFO submit-only mode: skipping provisioning, 600 synthetic pair(s)
+2026-06-18 17:27:17,695 INFO 600 live instance(s) available for submission
+2026-06-18 17:27:17,695 INFO phase 2: submitting for 60s, concurrency 32
+2026-06-18 17:27:18,695 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=297 att_per_s=297
+2026-06-18 17:27:19,695 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=595 att_per_s=298
+2026-06-18 17:27:20,696 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=906 att_per_s=311
+2026-06-18 17:27:21,702 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=981 att_per_s=75
+2026-06-18 17:27:22,707 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=1214 att_per_s=233
+2026-06-18 17:27:23,707 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=1520 att_per_s=306
+2026-06-18 17:27:24,708 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=1820 att_per_s=300
+2026-06-18 17:27:25,708 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=2120 att_per_s=300
+2026-06-18 17:27:26,708 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=2413 att_per_s=293
+2026-06-18 17:27:27,716 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=2585 att_per_s=172
+2026-06-18 17:27:28,727 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=2866 att_per_s=281
+2026-06-18 17:27:29,733 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=3012 att_per_s=146
+2026-06-18 17:27:30,734 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=3316 att_per_s=304
+2026-06-18 17:27:31,734 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=3613 att_per_s=297
+2026-06-18 17:27:32,734 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=3908 att_per_s=295
+2026-06-18 17:27:33,759 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=4043 att_per_s=135
+2026-06-18 17:27:34,763 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=4293 att_per_s=250
+2026-06-18 17:27:35,796 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=4512 att_per_s=219
+2026-06-18 17:27:36,796 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=4811 att_per_s=299
+2026-06-18 17:27:37,796 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=5113 att_per_s=302
+2026-06-18 17:27:38,797 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=5420 att_per_s=307
+2026-06-18 17:27:39,797 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=5724 att_per_s=304
+2026-06-18 17:27:40,797 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=5724 att_per_s=0
+2026-06-18 17:27:41,798 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=6020 att_per_s=296
+2026-06-18 17:27:42,798 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=6323 att_per_s=303
+2026-06-18 17:27:43,798 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=6324 att_per_s=1
+2026-06-18 17:27:44,799 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=6632 att_per_s=308
+2026-06-18 17:27:45,799 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=6937 att_per_s=305
+2026-06-18 17:27:46,799 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=7239 att_per_s=302
+2026-06-18 17:27:47,800 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=7538 att_per_s=299
+2026-06-18 17:27:48,800 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=7829 att_per_s=291
+2026-06-18 17:27:49,800 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=8135 att_per_s=306
+2026-06-18 17:27:50,811 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=8310 att_per_s=175
+2026-06-18 17:27:51,821 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=8502 att_per_s=192
+2026-06-18 17:27:52,836 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=8733 att_per_s=231
+2026-06-18 17:27:53,836 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=9032 att_per_s=299
+2026-06-18 17:27:54,837 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=9337 att_per_s=305
+2026-06-18 17:27:55,837 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=9637 att_per_s=300
+2026-06-18 17:27:56,837 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=9929 att_per_s=292
+2026-06-18 17:27:57,837 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=10065 att_per_s=136
+2026-06-18 17:27:58,866 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=10226 att_per_s=161
+2026-06-18 17:27:59,866 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=10522 att_per_s=296
+2026-06-18 17:28:00,866 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=10818 att_per_s=296
+2026-06-18 17:28:01,866 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=11120 att_per_s=302
+2026-06-18 17:28:02,867 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=11416 att_per_s=296
+2026-06-18 17:28:03,872 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=11618 att_per_s=202
+2026-06-18 17:28:04,876 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=11888 att_per_s=270
+2026-06-18 17:28:05,883 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=12022 att_per_s=134
+2026-06-18 17:28:06,883 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=12334 att_per_s=312
+2026-06-18 17:28:07,884 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=12643 att_per_s=309
+2026-06-18 17:28:08,884 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=12945 att_per_s=302
+2026-06-18 17:28:09,884 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=13241 att_per_s=296
+2026-06-18 17:28:10,885 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=13540 att_per_s=299
+2026-06-18 17:28:11,885 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=13540 att_per_s=0
+2026-06-18 17:28:12,885 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=13842 att_per_s=302
+2026-06-18 17:28:13,886 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=14137 att_per_s=295
+2026-06-18 17:28:14,890 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=14301 att_per_s=164
+2026-06-18 17:28:15,922 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=14486 att_per_s=185
+2026-06-18 17:28:16,938 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=14732 att_per_s=246
+2026-06-18 17:28:17,938 INFO ts phase=submit prov_inflight=0 att_inflight=32 prov_done=0 att_done=15026 att_per_s=294
+2026-06-18 17:28:18,444 INFO submissions done: 15058 ok, 0 errors, sharing 0/0 detected/attempted
+2026-06-18 17:28:18,473 INFO ========================================================
+2026-06-18 17:28:18,473 INFO STRESS TEST SUMMARY
+2026-06-18 17:28:18,473 INFO [attempt] {"name": "attempt", "count": 15058, "errors": 0, "mean_ms": 129.02, "p50_ms": 23.36, "p95_ms": 1013.54, "p99_ms": 1185.15, "max_ms": 1767.38, "throughput_per_s": 247.89, "wall_s": 60.75, "peak_concurrency": 32, "sharing_attempted": 0, "sharing_detected": 0}
+2026-06-18 17:28:18,474 INFO [sharing-accuracy] no sharing attempts recorded (set --sharing-chance > 0 to exercise RQ4)
+2026-06-18 17:28:18,474 INFO all artifacts written to suite/A1-conc32/

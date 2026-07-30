@@ -1,0 +1,50 @@
+[2m2026-06-19T12:38:36.876944Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Sigma Notes' team 900003 error: docker compose up failed for project ctf-sigma-notes-rn0jja (on runner)
+[2m2026-06-19T12:38:36.907362Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Sigma Notes' team 900006 error: docker compose up failed for project ctf-sigma-notes-7hmeif (on runner)
+[2m2026-06-19T12:38:36.922311Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Sigma Notes' team 900007 error: docker compose up failed for project ctf-sigma-notes-69yach (on runner)
+[2m2026-06-19T12:38:36.924065Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Sigma Notes' team 900000 error: docker compose up failed for project ctf-sigma-notes-xmkgsq (on runner)
+[2m2026-06-19T12:38:36.925064Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Sigma Notes' team 900004 error: docker compose up failed for project ctf-sigma-notes-tg1o9s (on runner)
+[2m2026-06-19T12:38:36.932868Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Sigma Notes' team 900005 error: docker compose up failed for project ctf-sigma-notes-ud0yr6 (on runner)
+[2m2026-06-19T12:41:33.366280Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Sigma Notes' team 900008
+[2m2026-06-19T12:41:33.398825Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Sigma Notes' team 900009
+[2m2026-06-19T12:41:35.163011Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Sigma Notes' team 900009 error: docker compose up failed for project ctf-sigma-notes-mn1juq (on runner)
+[2m2026-06-19T12:41:35.163961Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Sigma Notes' team 900008 error: docker compose up failed for project ctf-sigma-notes-dj9hrr (on runner)
+[2m2026-06-19T12:44:33.603308Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'notebook' team 900000
+[2m2026-06-19T12:44:33.604266Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'notebook' team 900001
+[2m2026-06-19T12:44:33.606932Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'notebook' team 900002
+[2m2026-06-19T12:44:33.607356Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'notebook' team 900003
+[2m2026-06-19T12:44:33.609582Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'notebook' team 900004
+[2m2026-06-19T12:44:33.612048Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'notebook' team 900006
+[2m2026-06-19T12:44:33.613921Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'notebook' team 900005
+[2m2026-06-19T12:44:33.614791Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'notebook' team 900007
+[2m2026-06-19T12:44:37.057221Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'notebook' team 900003 error: docker compose up failed for project ctf-notebook-qjtrz3 (on runner)
+[2m2026-06-19T12:44:37.134935Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'notebook' team 900000 error: docker compose up failed for project ctf-notebook-jdspns (on runner)
+[2m2026-06-19T12:44:37.219982Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'notebook' team 900005 error: docker compose up failed for project ctf-notebook-q1crdb (on runner)
+[2m2026-06-19T12:44:37.260320Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'notebook' team 900007 error: docker compose up failed for project ctf-notebook-jjbsl3 (on runner)
+[2m2026-06-19T12:44:37.261356Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'notebook' team 900004 error: docker compose up failed for project ctf-notebook-78zs9e (on runner)
+[2m2026-06-19T12:44:37.263512Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'notebook' team 900006 error: docker compose up failed for project ctf-notebook-zds5m4 (on runner)
+[2m2026-06-19T12:44:37.265256Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'notebook' team 900002 error: docker compose up failed for project ctf-notebook-fs04e1 (on runner)
+[2m2026-06-19T12:44:37.265984Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'notebook' team 900001 error: docker compose up failed for project ctf-notebook-wa3gx2 (on runner)
+[2m2026-06-19T12:47:33.742106Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'notebook' team 900008
+[2m2026-06-19T12:47:33.766927Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'notebook' team 900009
+[2m2026-06-19T12:47:35.538437Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'notebook' team 900009 error: docker compose up failed for project ctf-notebook-dznkrx (on runner)
+[2m2026-06-19T12:47:35.538437Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'notebook' team 900008 error: docker compose up failed for project ctf-notebook-gvvcsi (on runner)
+[2m2026-06-19T12:50:33.967196Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Vault volt' team 900000
+[2m2026-06-19T12:50:33.967601Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Vault volt' team 900001
+[2m2026-06-19T12:50:33.969574Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Vault volt' team 900004
+[2m2026-06-19T12:50:33.971376Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Vault volt' team 900003
+[2m2026-06-19T12:50:33.971612Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Vault volt' team 900002
+[2m2026-06-19T12:50:33.974829Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Vault volt' team 900005
+[2m2026-06-19T12:50:33.975323Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Vault volt' team 900006
+[2m2026-06-19T12:50:33.978367Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Vault volt' team 900007
+[2m2026-06-19T12:50:37.396219Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Vault volt' team 900000 error: docker compose up failed for project ctf-vault-volt-asas5w (on runner)
+[2m2026-06-19T12:50:37.550275Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Vault volt' team 900002 error: docker compose up failed for project ctf-vault-volt-dkjmyx (on runner)
+[2m2026-06-19T12:50:37.567171Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Vault volt' team 900001 error: docker compose up failed for project ctf-vault-volt-g0xvfu (on runner)
+[2m2026-06-19T12:50:37.582171Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Vault volt' team 900006 error: docker compose up failed for project ctf-vault-volt-h6ovrf (on runner)
+[2m2026-06-19T12:50:37.590348Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Vault volt' team 900004 error: docker compose up failed for project ctf-vault-volt-xulxuo (on runner)
+[2m2026-06-19T12:50:37.609317Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Vault volt' team 900003 error: docker compose up failed for project ctf-vault-volt-ujgbcj (on runner)
+[2m2026-06-19T12:50:37.615952Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Vault volt' team 900007 error: docker compose up failed for project ctf-vault-volt-9ln8py (on runner)
+[2m2026-06-19T12:50:37.629341Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Vault volt' team 900005 error: docker compose up failed for project ctf-vault-volt-vu5i6v (on runner)
+[2m2026-06-19T12:53:34.043848Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Vault volt' team 900008
+[2m2026-06-19T12:53:34.074735Z[0m [32m INFO[0m [2mremote_monitor[0m[2m:[0m provision_bg: starting 'Vault volt' team 900009
+[2m2026-06-19T12:53:35.859289Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Vault volt' team 900008 error: docker compose up failed for project ctf-vault-volt-oiqqz8 (on runner)
+[2m2026-06-19T12:53:35.861050Z[0m [31mERROR[0m [2mremote_monitor[0m[2m:[0m provision_bg: 'Vault volt' team 900009 error: docker compose up failed for project ctf-vault-volt-wjqtko (on runner)

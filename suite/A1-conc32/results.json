@@ -1,0 +1,49 @@
+{
+  "started": "2026-06-18T17:27:17.695386Z",
+  "config": {
+    "monitor_url": "http://ctf-landing.lan.xstf.pt:33133",
+    "ctfd_url": "http://ctf-landing.lan.xstf.pt",
+    "challenge_source": "monitor",
+    "challenges": "stress-a,stress-b,stress-c",
+    "teams": 200,
+    "team_base": 900000,
+    "provision_concurrency": 16,
+    "poll_timeout": 120.0,
+    "submit_concurrency": 32,
+    "submit_duration": 60.0,
+    "correct_chance": 0.1,
+    "sharing_chance": 0.1,
+    "no_provision": false,
+    "no_submit": false,
+    "provision_no_wait": false,
+    "submit_only": true,
+    "cleanup": false,
+    "cleanup_only": false,
+    "output": "results.json",
+    "log_file": "monitor_stress.log",
+    "csv_prefix": "monitor_stress",
+    "run_dir": "suite/A1-conc32"
+  },
+  "challenges": [
+    "stress-a",
+    "stress-b",
+    "stress-c"
+  ],
+  "attempt": {
+    "name": "attempt",
+    "count": 15058,
+    "errors": 0,
+    "mean_ms": 129.02,
+    "p50_ms": 23.36,
+    "p95_ms": 1013.54,
+    "p99_ms": 1185.15,
+    "max_ms": 1767.38,
+    "throughput_per_s": 247.89,
+    "wall_s": 60.75,
+    "peak_concurrency": 32,
+    "sharing_attempted": 0,
+    "sharing_detected": 0
+  },
+  "finished": "2026-06-18T17:28:18.473416Z",
+  "run_dir": "suite/A1-conc32"
+}

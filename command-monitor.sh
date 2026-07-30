@@ -4,7 +4,7 @@
 #
 # Fill in MONITOR_TOKEN below (the monitor's admin token, NOT the CTFd token).
 # The CTFd URL/token defaults inside monitor_stress.py already point at the testbed
-# (http://ctf-landing.xstf.lan); they are only consulted with --challenge-source ctfd.
+# (http://ctf-landing.lan.xstf.pt); they are only consulted with --challenge-source ctfd.
 #
 # WARNING: provisioning starts REAL containers — teams x challenges of them. Each
 # instance consumes RAM, a host port, and (for compose challenges) a Docker network;
@@ -17,7 +17,7 @@
 
 set -euo pipefail
 
-MONITOR_URL="http://ctf-landing.xstf.lan:33133"
+MONITOR_URL="http://ctf-landing.lan.xstf.pt:33133"
 MONITOR_TOKEN="${MONITOR_TOKEN:-REPLACE_WITH_MONITOR_TOKEN}"
 
 python monitor_stress.py \
